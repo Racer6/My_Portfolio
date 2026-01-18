@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Projects | Soumyajit</title>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="about.html">About Me</a></li>
+      </ul>
+    </nav>
+
+  </header>
+  <video class="video-bg" autoplay muted loop>
+    <source src="Resources/ProjectBGvideo.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+
+  <div class="container">
+
+    <h1 id="typing-name"></h1>
+    <!-- <audio id="keySound" src="Resources/key.mp3" preload="auto"></audio> -->
+
+    <section id="project-content" style="display: none;">
+      <ul class="projects-list">
+
+        <li>
+          <strong><b>Industrial Smart Kitchen Technology</b></strong>
+          <ul class="sub-list">
+            <li>Designed an automated kitchen system using microcontrollers (C).</li>
+            <li>Reduced manual intervention in industrial settings.</li>
+          </ul>
+        </li>
+
+        <li>
+          <strong><b>Doctor Booking System</b></strong>
+          <ul class="sub-list">
+            <li>Web-based appointment scheduler (html , css , javascript) with user authentication.</li>
+          </ul>
+        </li>
+
+        <li>
+          <strong><b>Health-care Chatbot website</b></strong>
+          <ul class="sub-list">
+            <li>Web development using (html , css , javascript).</li>
+          </ul>
+        </li>
+
+        <li>
+          <strong><b>Food Ordering Website</b></strong>
+          <ul class="sub-list">
+            <li>Full-stack development using modern web frameworks.</li>
+          </ul>
+        </li>
+
+        <li>
+          <strong><b>Embedded System to make washing machine</b></strong>
+          <ul class="sub-list">
+            <li>PIC16F877A microcontroller virtually in PICSimLab , embedded C language used.</li>
+          </ul>
+        </li>
+
+        <li>
+          <strong><b>My portfolio website</b></strong>
+          <ul class="sub-list">
+            <li>Using html , css , javascript.</li>
+          </ul>
+        </li>
+
+      </ul>
+
+    </section>
+
+    <script>
+      const text = "My Projects";
+      let index = 0;
+      const speed = 120;
+
+      const typingElement = document.getElementById("typing-name");
+      const projectContent = document.getElementById("project-content");
+
+      function typeEffect() {
+        if (index < text.length) {
+          typingElement.textContent += text.charAt(index);
+          index++;
+          setTimeout(typeEffect, speed);
+        } else {
+          projectContent.style.display = "block";
+        }
+      }
+
+      window.onload = typeEffect;
+    </script>
+  </div>
+  </div>
+
+  <footer class=footer-site>
+    <h2>Get in touch</h2>
+    <div>
+      <a href="Resources/SoumyajitResume.pdf" download class="resume-btn">
+        Download My Resume
+      </a>
+    </div>
+    <div class="footer-icons">
+
+      <!-- Phone -->
+      <a href="tel:+91 8335872755">
+        <img src="Resources/phone-call.jpg" alt="Phone">
+      </a>
+
+      <!-- Email -->
+      <a href="mailto:soumyanalikul2020@gmail.com">
+        <img src="Resources/email.jpg" alt="Email">
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/Racer6" target="_blank">
+        <img src="Resources/github.jpg" alt="GitHub">
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/yourprofile/" target="_blank">
+        <img src="Resources/linkedin.jpg" alt="LinkedIn">
+      </a>
+
+    </div>
+
+    <p>&copy copyright 2025 Soumyajit Sarkar | All rights reserved.</p>
+  </footer>
+</body>
+
+</html>

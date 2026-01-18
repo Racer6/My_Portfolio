@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Education | Soumyajit</title>
+</head>
+
+<body>
+
+    <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="about.html">About Me</a></li>
+      </ul>
+    </nav>
+
+  </header>
+    <!-- BACKGROUND VIDEO -->
+    <video class="video-bg" autoplay muted loop>
+        <source src="Resources/EducationBGvideo.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="container">
+
+        <div class="typing-wrapper">
+            <h1 id="typing-name"></h1>
+            <!-- <audio id="keySound" src="Resources/key.mp3" preload="auto"></audio> -->
+
+        </div>
+        <section id="education-content" style="display: none;">
+            <!-- <div class="timeline">-->
+                <div class="timeline-item-left">
+                    <!--<span class="timeline-dot"></span> -->
+                    <div class="EducationContent">
+                        <h2>Bachelor of Technology in Computer Science and Engineering(B.tech)</h2>
+                        <p>MCKV Institute Of Engineering</p>
+                        <span>Pursuing(Expected 2026)</span>
+                    </div>
+                </div>
+                <div class="timeline-item-right">
+                    <!--<span class="timeline-dot"></span> -->
+                    <div class="EducationContent">
+                        <h2>Higher Secondary in pure Science(WBCHSE board)</h2>
+                        <p>Nalikul Deshbandhu Bani Mandir High School</p>
+                        <span>Completed in 2022</span>
+                    </div>
+                </div>
+                <div class="timeline-item-left">
+                    <!--<span class="timeline-dot"></span> -->
+                    <div class="EducationContent">
+                        <h2>Madhyamik Pariksha | 10th standard(WBBSE board)</h2>
+                        <p>Nalikul Deshbandhu Bani Mandir High School</p>
+                        <span>Completed in 2020</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            const text = "My Education";
+            let index = 0;
+            const speed = 120;
+
+            const typingElement = document.getElementById("typing-name");
+            const educationContent = document.getElementById("education-content");
+
+            function typeEffect() {
+                if (index < text.length) {
+                    typingElement.textContent += text.charAt(index);
+                    index++;
+                    setTimeout(typeEffect, speed);
+                } else {
+                    educationContent.style.display = "block";
+                }
+            }
+
+            window.onload = typeEffect;
+        </script>
+    </div>
+    </div>
+    <footer class=footer-site>
+        <h2>Get in touch</h2>
+        <div>
+            <a href="Resources/SoumyajitResume.pdf" download class="resume-btn">
+                Download My Resume
+            </a>
+        </div>
+        <div class="footer-icons">
+
+            <!-- Phone -->
+            <a href="tel:+91 8335872755">
+                <img src="Resources/phone-call.jpg" alt="Phone">
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:soumyanalikul2020@gmail.com">
+                <img src="Resources/email.jpg" alt="Email">
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/Racer6" target="_blank">
+                <img src="Resources/github.jpg" alt="GitHub">
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/yourprofile/" target="_blank">
+                <img src="Resources/linkedin.jpg" alt="LinkedIn">
+            </a>
+
+        </div>
+
+        <p>&copy copyright 2025 Soumyajit Sarkar | All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
